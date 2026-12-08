@@ -197,6 +197,6 @@ Code: Apache License 2.0 (see `LICENSE`).
 The test set is derived from [HomoRich](https://huggingface.co/datasets/MahtaFetrat/HomoRich-G2P-Persian),
 released under CC0-1.0.
 
-## 📖 Citation
+## Contact
 
-If you use this code or the test set, please cite the paper (citation to be added on publication).
+For any inquiries or contributions, please contact hasanjalali@ut.ac.ir, mohaddesi.t@gmail.com.
