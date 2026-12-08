@@ -1,0 +1,1100 @@
+{
+ "آرم": [
+  "?ARam",
+  "?ARm"
+ ],
+ "آورد": [
+  "?AvaRad",
+  "?AvaRd"
+ ],
+ "ابر": [
+  "?abR",
+  "?abaR"
+ ],
+ "ابی": [
+  "?Abi",
+  "?ebi"
+ ],
+ "اجر": [
+  "?AdZoR",
+  "?adZR"
+ ],
+ "ادبا": [
+  "?adabA",
+  "?odabA"
+ ],
+ "ارایه": [
+  "?ARAje",
+  "?eRA?e"
+ ],
+ "اره": [
+  "?ARe",
+  "?aRRe"
+ ],
+ "اشراف": [
+  "?aSRAf",
+  "?eSRAf"
+ ],
+ "اشغال": [
+  "?ASq1Al",
+  "?eSq1Al"
+ ],
+ "اشکال": [
+  "?aSkAl",
+  "?eSkAl"
+ ],
+ "اعمال": [
+  "?a?mAl",
+  "?e?mAl"
+ ],
+ "افشاند": [
+  "?afSAnad",
+  "?afSAnd"
+ ],
+ "المان": [
+  "?AlmAn",
+  "?elemAn"
+ ],
+ "امین": [
+  "?Amin",
+  "?amin"
+ ],
+ "اه": [
+  "?Ah",
+  "?ah"
+ ],
+ "اوا": [
+  "?AvA",
+  "?evA"
+ ],
+ "اپل": [
+  "?apel",
+  "?epol"
+ ],
+ "ببر": [
+  "babR",
+  "bebaR"
+ ],
+ "بخار": [
+  "bexAR",
+  "boxAR"
+ ],
+ "بخور": [
+  "boxoR",
+  "buxuR"
+ ],
+ "بده": [
+  "bade",
+  "bede"
+ ],
+ "بدهی": [
+  "bedahi",
+  "bedehi"
+ ],
+ "بدو": [
+  "badv",
+  "bodo"
+ ],
+ "بر": [
+  "baR",
+  "beR",
+  "boR"
+ ],
+ "بردار": [
+  "baRdAR",
+  "boRdAR"
+ ],
+ "برده": [
+  "baRde",
+  "boRde"
+ ],
+ "برس": [
+  "beRes",
+  "boRes"
+ ],
+ "برم": [
+  "baRam",
+  "beRam"
+ ],
+ "برنج": [
+  "beRandZ",
+  "beRendZ"
+ ],
+ "برند": [
+  "baRand",
+  "beRand"
+ ],
+ "برنده": [
+  "baRande",
+  "boRRande"
+ ],
+ "بره": [
+  "baRRe",
+  "beRe"
+ ],
+ "برگرداند": [
+  "baRgaRdAnad",
+  "baRgaRdAnd"
+ ],
+ "بری": [
+  "baRi",
+  "beRi",
+  "boRi"
+ ],
+ "برید": [
+  "baRid",
+  "beRid",
+  "boRid"
+ ],
+ "بعد": [
+  "ba?d",
+  "bo?d"
+ ],
+ "بنا": [
+  "banA",
+  "bannA"
+ ],
+ "به": [
+  "bah",
+  "be",
+  "beh"
+ ],
+ "بکن": [
+  "bekkan",
+  "bokon"
+ ],
+ "بین": [
+  "bejn",
+  "bin"
+ ],
+ "تاباند": [
+  "tAbAnad",
+  "tAbAnd"
+ ],
+ "ترساند": [
+  "taRsAnad",
+  "taRsAnd"
+ ],
+ "ترک": [
+  "taRak",
+  "taRk",
+  "toRk"
+ ],
+ "ترکان": [
+  "teRekAn",
+  "teRekAnd",
+  "toRkAn"
+ ],
+ "ترکاند": [
+  "teRekAn",
+  "teRekAnad",
+  "teRekAnd"
+ ],
+ "تست": [
+  "test",
+  "tost"
+ ],
+ "تن": [
+  "tan",
+  "ton"
+ ],
+ "تند": [
+  "tanad",
+  "tond"
+ ],
+ "تنگ": [
+  "tang",
+  "tong"
+ ],
+ "تو": [
+  "to",
+  "tu"
+ ],
+ "تپاند": [
+  "tapAnad",
+  "tapAnd"
+ ],
+ "تکاند": [
+  "tekAnad",
+  "tekAnd"
+ ],
+ "تکه": [
+  "take",
+  "tekke"
+ ],
+ "جدا": [
+  "dZeddan",
+  "dZodA"
+ ],
+ "جرم": [
+  "dZeRm",
+  "dZoRm"
+ ],
+ "جست": [
+  "dZast",
+  "dZost"
+ ],
+ "جلد": [
+  "dZald",
+  "dZeld"
+ ],
+ "جنب": [
+  "dZanb",
+  "dZonb"
+ ],
+ "جنگ": [
+  "dZang",
+  "dZong"
+ ],
+ "جو": [
+  "dZav",
+  "dZo",
+  "dZu"
+ ],
+ "جور": [
+  "dZoR",
+  "dZuR"
+ ],
+ "جوشاند": [
+  "dZuSAnad",
+  "dZuSAnd"
+ ],
+ "جوید": [
+  "dZavid",
+  "dZujad"
+ ],
+ "حسن": [
+  "hasan",
+  "hosn"
+ ],
+ "حقه": [
+  "haq1q1e",
+  "hoq1q1e"
+ ],
+ "حلال": [
+  "halAl",
+  "hallAl"
+ ],
+ "خاراند": [
+  "xARAnad",
+  "xARAnd"
+ ],
+ "خرد": [
+  "xaRad",
+  "xeRad",
+  "xoRad",
+  "xoRd"
+ ],
+ "خرم": [
+  "xaRam",
+  "xoRRam"
+ ],
+ "خفت": [
+  "xeffat",
+  "xeft",
+  "xoft"
+ ],
+ "خلف": [
+  "xalaf",
+  "xolf"
+ ],
+ "خلق": [
+  "xalq1",
+  "xolq1"
+ ],
+ "خنداند": [
+  "xandAnad",
+  "xandAnd"
+ ],
+ "خواباند": [
+  "xAbAnad",
+  "xAbAnd"
+ ],
+ "خواند": [
+  "xAnad",
+  "xAnd"
+ ],
+ "خوراند": [
+  "xoRAnad",
+  "xoRAnd"
+ ],
+ "خورد": [
+  "xoRad",
+  "xoRd"
+ ],
+ "خیر": [
+  "xajjeR",
+  "xejR"
+ ],
+ "خیساند": [
+  "xisAnad",
+  "xisAnd"
+ ],
+ "درد": [
+  "daRad",
+  "daRd"
+ ],
+ "درهم": [
+  "daRham",
+  "deRham"
+ ],
+ "درک": [
+  "daRak",
+  "daRk"
+ ],
+ "دم": [
+  "dam",
+  "dom"
+ ],
+ "ده": [
+  "dah",
+  "deh"
+ ],
+ "دهم": [
+  "daham",
+  "dahom"
+ ],
+ "دواند": [
+  "davAnad",
+  "davAnd"
+ ],
+ "دود": [
+  "davad",
+  "dud"
+ ],
+ "دور": [
+  "doR",
+  "duR"
+ ],
+ "دوران": [
+  "davaRAn",
+  "doRAn"
+ ],
+ "دوره": [
+  "doRe",
+  "duRe"
+ ],
+ "دوم": [
+  "davam",
+  "dovvom"
+ ],
+ "دین": [
+  "dejn",
+  "din"
+ ],
+ "راند": [
+  "RAnad",
+  "RAnd"
+ ],
+ "رب": [
+  "Rabb",
+  "Robb"
+ ],
+ "رحم": [
+  "Rahem",
+  "Rahm"
+ ],
+ "رس": [
+  "Res",
+  "Ros"
+ ],
+ "رساند": [
+  "ResAnad",
+  "ResAnd"
+ ],
+ "رسم": [
+  "Rasm",
+  "Resam"
+ ],
+ "رم": [
+  "Ram",
+  "Rom"
+ ],
+ "رنجاند": [
+  "RandZAnad",
+  "RandZAnd"
+ ],
+ "رهاند": [
+  "RahAnad",
+  "RahAnd"
+ ],
+ "رود": [
+  "Ravad",
+  "Rud"
+ ],
+ "روی": [
+  "Ravi",
+  "Ruj"
+ ],
+ "رویه": [
+  "Ravijje",
+  "Ruje"
+ ],
+ "زهره": [
+  "zahRe",
+  "zohRe"
+ ],
+ "سبک": [
+  "sabk",
+  "sabok"
+ ],
+ "سحر": [
+  "sahaR",
+  "sehR"
+ ],
+ "سر": [
+  "saR",
+  "seR",
+  "seRR",
+  "soR"
+ ],
+ "سرم": [
+  "saRam",
+  "seRom"
+ ],
+ "سرو": [
+  "saRv",
+  "seRv"
+ ],
+ "سرور": [
+  "saRvaR",
+  "seRveR",
+  "soRuR"
+ ],
+ "سری": [
+  "seRRi",
+  "seRi"
+ ],
+ "سمبل": [
+  "sambal",
+  "sambol",
+  "sombol"
+ ],
+ "سمت": [
+  "samt",
+  "semat"
+ ],
+ "سنت": [
+  "sennet",
+  "sent",
+  "sonnat"
+ ],
+ "سنی": [
+  "senni",
+  "sonni"
+ ],
+ "سوزاند": [
+  "suzAnad",
+  "suzAnd"
+ ],
+ "سپرد": [
+  "sepoRad",
+  "sepoRd"
+ ],
+ "سپرم": [
+  "sepaRam",
+  "sepoRam"
+ ],
+ "سیر": [
+  "sejR",
+  "siR"
+ ],
+ "شان": [
+  "SAn",
+  "Sa?n"
+ ],
+ "شبه": [
+  "Sabah",
+  "Sebh"
+ ],
+ "شدید": [
+  "Sadid",
+  "Sodid"
+ ],
+ "شرف": [
+  "SaRaf",
+  "SoRof"
+ ],
+ "شست": [
+  "Sast",
+  "Sost"
+ ],
+ "شش": [
+  "SeS",
+  "SoS"
+ ],
+ "شل": [
+  "Sal",
+  "Sol"
+ ],
+ "شما": [
+  "SemA",
+  "SomA"
+ ],
+ "شناساند": [
+  "SenAsAnad",
+  "SenAsAnd"
+ ],
+ "شنود": [
+  "Senavad",
+  "Sonud"
+ ],
+ "شهرت": [
+  "SahRat",
+  "SohRat"
+ ],
+ "شوم": [
+  "Savam",
+  "Sum"
+ ],
+ "شوید": [
+  "Savid",
+  "Sivid",
+  "Sujad"
+ ],
+ "شکر": [
+  "SekaR",
+  "SokR"
+ ],
+ "صرف": [
+  "saRf",
+  "seRf"
+ ],
+ "صفر": [
+  "safaR",
+  "sefR"
+ ],
+ "طبق": [
+  "tabaq1",
+  "tebq1"
+ ],
+ "عالم": [
+  "?Alam",
+  "?Alem"
+ ],
+ "عرضه": [
+  "?aRze",
+  "?oRze"
+ ],
+ "عرفا": [
+  "?oRafA",
+  "?oRfan"
+ ],
+ "عرق": [
+  "?aRaq1",
+  "?eRq1"
+ ],
+ "عقبی": [
+  "?aq1abi",
+  "?oq1bA"
+ ],
+ "علم": [
+  "?alam",
+  "?elm"
+ ],
+ "علی": [
+  "?ali",
+  "?elli"
+ ],
+ "عمر": [
+  "?omR",
+  "?omaR"
+ ],
+ "عود": [
+  "?od",
+  "?ud"
+ ],
+ "فرار": [
+  "faRAR",
+  "faRRAR"
+ ],
+ "فراری": [
+  "faRARi",
+  "feRARi"
+ ],
+ "فرانک": [
+  "faRAnak",
+  "feRAnk"
+ ],
+ "فهماند": [
+  "fahmAnad",
+  "fahmAnd"
+ ],
+ "فوت": [
+  "fot",
+  "fut"
+ ],
+ "فک": [
+  "fakk",
+  "fok"
+ ],
+ "قدم": [
+  "q1adam",
+  "q1addam"
+ ],
+ "قسم": [
+  "q1asam",
+  "q1esm"
+ ],
+ "قطر": [
+  "q1ataR",
+  "q1otR"
+ ],
+ "قطعه": [
+  "q1at?e",
+  "q1et?e"
+ ],
+ "قل": [
+  "q1el",
+  "q1ol"
+ ],
+ "قمری": [
+  "q1amaRi",
+  "q1omRi"
+ ],
+ "قوت": [
+  "q1ovvat",
+  "q1ut"
+ ],
+ "لب": [
+  "lab",
+  "lobb"
+ ],
+ "لرزاند": [
+  "laRzAnad",
+  "laRzAnd"
+ ],
+ "لغز": [
+  "laq1z",
+  "loq1oz"
+ ],
+ "لمباند": [
+  "lombAnad",
+  "lombAnd"
+ ],
+ "لنگ": [
+  "lang",
+  "leng",
+  "long"
+ ],
+ "لی‌لی": [
+  "lejlej",
+  "lili"
+ ],
+ "ماند": [
+  "mAnad",
+  "mAnd"
+ ],
+ "مایل": [
+  "mAjel",
+  "mAjl"
+ ],
+ "مبدل": [
+  "mobaddal",
+  "mobaddel"
+ ],
+ "مبلغ": [
+  "mablaq1",
+  "moballeq1"
+ ],
+ "مثل": [
+  "masal",
+  "mesl"
+ ],
+ "مجاز": [
+  "madZAz",
+  "modZAz"
+ ],
+ "محرم": [
+  "mahRam",
+  "mohaRRam"
+ ],
+ "محقق": [
+  "mohaq1q1aq1",
+  "mohaq1q1eq1"
+ ],
+ "مد": [
+  "madd",
+  "mod"
+ ],
+ "مراجع": [
+  "maRAdZe?",
+  "moRAdZe?"
+ ],
+ "مرد": [
+  "maRd",
+  "moRd"
+ ],
+ "مردم": [
+  "maRdom",
+  "moRdam"
+ ],
+ "مسلم": [
+  "mosallam",
+  "moslem"
+ ],
+ "مسکن": [
+  "maskan",
+  "mosakken"
+ ],
+ "مشرف": [
+  "moSRef",
+  "moSaRRaf"
+ ],
+ "مصر": [
+  "mesR",
+  "moseRR"
+ ],
+ "معبر": [
+  "ma?baR",
+  "mo?abbeR"
+ ],
+ "معین": [
+  "mo?ajjan",
+  "mo?in"
+ ],
+ "مفصل": [
+  "mafsal",
+  "mofassal"
+ ],
+ "مقدم": [
+  "maq1dam",
+  "moq1addam"
+ ],
+ "مقطع": [
+  "maq1ta?",
+  "moq1atta?"
+ ],
+ "ملا": [
+  "mala?",
+  "mollA"
+ ],
+ "ملاک": [
+  "mallAk",
+  "melAk"
+ ],
+ "منکر": [
+  "monkaR",
+  "monkeR"
+ ],
+ "مهر": [
+  "mehR",
+  "mohR"
+ ],
+ "مو": [
+  "mo",
+  "mu"
+ ],
+ "میدانی": [
+  "mejdAni",
+  "midAni"
+ ],
+ "نبرد": [
+  "nabaRad",
+  "nabaRd",
+  "naboRd"
+ ],
+ "نرم": [
+  "naRam",
+  "naRm"
+ ],
+ "نزد": [
+  "nazad",
+  "nazde"
+ ],
+ "نسبی": [
+  "nasabi",
+  "nesbi"
+ ],
+ "نشاند": [
+  "neSAnad",
+  "neSAnd"
+ ],
+ "نشست": [
+  "naSost",
+  "neSast"
+ ],
+ "نشسته": [
+  "naSoste",
+  "neSaste"
+ ],
+ "نفس": [
+  "nafas",
+  "nafs"
+ ],
+ "نقل": [
+  "naq1l",
+  "noq1l"
+ ],
+ "نمونه": [
+  "namune",
+  "nemune"
+ ],
+ "نکن": [
+  "nakkan",
+  "nakon"
+ ],
+ "هری": [
+  "haRi",
+  "heRRi",
+  "hoRRi"
+ ],
+ "هل": [
+  "hel",
+  "hol"
+ ],
+ "ور": [
+  "vaR",
+  "veR"
+ ],
+ "وسطی": [
+  "vasati",
+  "vostA"
+ ],
+ "ولو": [
+  "valo",
+  "velo"
+ ],
+ "پر": [
+  "paR",
+  "poR"
+ ],
+ "پراند": [
+  "paRAnad",
+  "paRAnd"
+ ],
+ "پرس": [
+  "peRes",
+  "poRs"
+ ],
+ "پرش": [
+  "paReS",
+  "poRaS"
+ ],
+ "پروراند": [
+  "paRvaRAnad",
+  "paRvaRAnd"
+ ],
+ "پرورد": [
+  "paRvaRad",
+  "paRvaRd"
+ ],
+ "پست": [
+  "past",
+  "post"
+ ],
+ "پلاس": [
+  "palAs",
+  "pelAs"
+ ],
+ "پهن": [
+  "pahn",
+  "pehen"
+ ],
+ "پوشاند": [
+  "puSAnad",
+  "puSAnd"
+ ],
+ "پژمرد": [
+  "paZmoRad",
+  "paZmoRd"
+ ],
+ "پی": [
+  "pej",
+  "pi"
+ ],
+ "پیچاند": [
+  "pitSAnad",
+  "pitSAnd"
+ ],
+ "چرخاند": [
+  "tSaRxAnad",
+  "tSaRxAnd"
+ ],
+ "چسباند": [
+  "tSasbAnad",
+  "tSasbAnd"
+ ],
+ "چشم": [
+  "tSaSm",
+  "tSeSam",
+  "tSeSm"
+ ],
+ "چلاند": [
+  "tSelAnad",
+  "tSelAnd"
+ ],
+ "چپاند": [
+  "tSapAnad",
+  "tSapAnd"
+ ],
+ "چک": [
+  "tSak",
+  "tSek"
+ ],
+ "کابل": [
+  "kAbl",
+  "kAbol"
+ ],
+ "کارد": [
+  "kARad",
+  "kARd"
+ ],
+ "کت": [
+  "kat",
+  "kot"
+ ],
+ "کر": [
+  "kaR",
+  "koR"
+ ],
+ "کرات": [
+  "kaRRAt",
+  "koRAt"
+ ],
+ "کرد": [
+  "kaRd",
+  "koRd"
+ ],
+ "کرم": [
+  "kaRam",
+  "keRem",
+  "keRm",
+  "koRom"
+ ],
+ "کره": [
+  "kaRe",
+  "koRRe",
+  "koRe"
+ ],
+ "کش": [
+  "keS",
+  "koS"
+ ],
+ "کشاند": [
+  "keSAnad",
+  "keSAnd"
+ ],
+ "کشت": [
+  "keSt",
+  "koSt"
+ ],
+ "کشتی": [
+  "kaSti",
+  "keSti",
+  "koSti"
+ ],
+ "کشند": [
+  "keSand",
+  "koSand"
+ ],
+ "کشیم": [
+  "keSim",
+  "koSim"
+ ],
+ "کل": [
+  "kal",
+  "kel",
+  "kol"
+ ],
+ "کلفت": [
+  "kolfat",
+  "koloft"
+ ],
+ "کمی": [
+  "kami",
+  "kammi"
+ ],
+ "کن": [
+  "kan",
+  "kon"
+ ],
+ "کند": [
+  "kanad",
+  "kand",
+  "konad",
+  "kond"
+ ],
+ "کنده": [
+  "kande",
+  "konde"
+ ],
+ "کندی": [
+  "kandi",
+  "kenedi",
+  "kondi"
+ ],
+ "کنف": [
+  "kanaf",
+  "kenef"
+ ],
+ "کنه": [
+  "kane",
+  "konh"
+ ],
+ "کیف": [
+  "kejf",
+  "kif"
+ ],
+ "گذراند": [
+  "gozaRAnad",
+  "gozaRAnd"
+ ],
+ "گرد": [
+  "gaRd",
+  "geRd"
+ ],
+ "گردان": [
+  "gaRdAn",
+  "goRdAn"
+ ],
+ "گرداند": [
+  "gaRdAnad",
+  "gaRdAnd"
+ ],
+ "گرده": [
+  "gaRde",
+  "geRde",
+  "goRde"
+ ],
+ "گرم": [
+  "gaRm",
+  "geRam"
+ ],
+ "گریاند": [
+  "geRjAnad",
+  "geRjAnd"
+ ],
+ "گریم": [
+  "geRim",
+  "geRjam"
+ ],
+ "گزید": [
+  "gazid",
+  "gozid"
+ ],
+ "گل": [
+  "gel",
+  "gol"
+ ],
+ "گله": [
+  "galle",
+  "gele"
+ ],
+ "گنجاند": [
+  "gondZAnad",
+  "gondZAnd"
+ ],
+ "گنگ": [
+  "gang",
+  "gong"
+ ],
+ "یاس": [
+  "jAs",
+  "ja?s"
+ ],
+ "یمن": [
+  "jaman",
+  "jomn"
+ ]
+}
