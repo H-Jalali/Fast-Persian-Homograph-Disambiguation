@@ -28,7 +28,28 @@ There is no decoder, no KV cache and no beam search, and an illegal output is
 impossible by construction. The sentence encoder is mT5-small's encoder with its
 250,112-entry vocabulary pruned to the 4,019 units the Persian corpus uses.
 
-<!-- RESULTS -->
+## 📈 Results
+
+All systems are trained on the same 48,174 instances of the rebuilt corpus and scored by
+exact match on its 6,022-instance test set (`data/test.jsonl`). CPU latency is per
+sentence, batch size 1, on an Intel Core i5-14400F with 6 threads pinned to the
+performance cores, and with a single thread; speed-ups are relative to the ByT5 baseline.
+
+| System | Params | Disk | Accuracy (%) | CPU, 6 threads (ms) | CPU, 1 thread (ms) | Speed-up |
+|---|---|---|---|---|---|---|
+| ByT5 seq2seq (baseline) | 299.6M | 1,143 MB | 90.97 (91.63 given the candidates) | 116.7 | 368.4 | 1× |
+| mT5 seq2seq (baseline) | 299.6M | 1,145 MB | 86.07 | 54.6 | 105.9 | 2× |
+| **ParsHomo-M8** | 21.4M | 84 MB | **89.77** (90.01 ± 0.20, 5 seeds) | 4.8 | 11.7 | 24× |
+| ParsHomo-M6 | 16.6M | 66 MB | 85.65 | 3.8 | 9.1 | 31× |
+| ParsHomo-M4 | 11.9M | 48 MB | 85.79 | 2.9 | 6.4 | 41× |
+| ParsHomo-M2 | 7.2M | 30 MB | 85.44 | 1.9 | 3.7 | 60× |
+| ParsHomo-S | 5.7M | 22 MB | 83.48 | 1.3 | 2.1 | 92× |
+
+Majority-class baseline: 46.55%.
+
+**Unseen homographs.** With 40 homographs withheld from training entirely (8,934 test
+instances), ParsHomo-M8 reaches **57.58%** against a chance level of
+48.27%, and 89.71% on the homographs it was trained on.
 
 ---
 
